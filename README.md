@@ -1,12 +1,12 @@
 # CppUTest FreeRTOS Docker
 
 Two layered Docker images that extend
-[CppUTestDocker](https://github.com/DavidCozens/CppUTestDocker) with FreeRTOS
+[CppUTestDocker](https://github.com/cososo-ltd/CppUTestDocker) with FreeRTOS
 upstream sources and (optionally) an ARM cross toolchain plus QEMU.
 
-Used by [SolidSyslog](https://github.com/DavidCozens/solid-syslog) for
+Used by [SolidSyslog](https://github.com/cososo-ltd/solid-syslog) for
 host-side TDD of `Platform/FreeRtos/` adapters and for cross-building
-`Example/FreeRtos/` targets that run under QEMU emulation.
+the targets under `Bdd/Targets/` that run under QEMU emulation.
 
 ## Images
 
