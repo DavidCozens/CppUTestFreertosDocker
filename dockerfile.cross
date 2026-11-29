@@ -1,7 +1,7 @@
 # TOP image — cross builds + QEMU emulation + GDB attach.
 #
 # Layered on top of the FreeRTOS sources image. Adds the ARM cross toolchain
-# and qemu-system-arm so Example/FreeRtos targets can cross-compile and run
+# and qemu-system-arm so the targets under Bdd/Targets can cross-compile and run
 # under emulation in CI and on developer machines.
 #
 # BASE_TAG is supplied by the publishing workflow and pins the FROM image to
