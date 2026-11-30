@@ -176,8 +176,8 @@ ENV CMSIS_PATH=/opt/cmsis
 # built on V11.3.0); a new kernel minor waits for its wrapper. Bump both in
 # one commit. No submodules.
 # renovate: datasource=git-tags packageName=https://github.com/ARM-software/CMSIS-FreeRTOS.git
-ARG CMSIS_FREERTOS_TAG=v11.3.0
-ARG CMSIS_FREERTOS_SHA=4dd0035148cdc106f892877c27cba77d1de717d2
+ARG CMSIS_FREERTOS_TAG=v11.3.3
+ARG CMSIS_FREERTOS_SHA=9d63ee7fc3dcaef9cf8eec4f588cc018a0015849
 RUN git clone --depth=1 --branch=${CMSIS_FREERTOS_TAG} \
       https://github.com/ARM-software/CMSIS-FreeRTOS.git /opt/cmsis-freertos \
  && cd /opt/cmsis-freertos \
